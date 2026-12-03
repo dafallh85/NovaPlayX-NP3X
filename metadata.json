@@ -1,7 +1,7 @@
 {
   "name": "NovaPlayX",
   "symbol": "NP3X",
-  "description": "NovaPlayX (NP3X) is a Solana SPL token with a fixed supply of 1,000,000,000 tokens.",
+  "description": "NovaPlayX (NP3X) is a Solana SPL token.",
   "image": "https://raw.githubusercontent.com/dafallh85/NovaPlayX-NP3X/main/NP3X_256px.png",
   "external_url": "https://github.com/dafallh85/NovaPlayX-NP3X",
   "seller_fee_basis_points": 0,
