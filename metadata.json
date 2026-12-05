@@ -1,18 +1,19 @@
 {
-  "name": "NovaPlayX",
-  "symbol": "NP3X",
-  "description": "NovaPlayX (NP3X) is a Solana SPL token.",
-  "image": "https://raw.githubusercontent.com/dafallh85/NovaPlayX-NP3X/main/NP3X_256px.png",
-  "external_url": "https://github.com/dafallh85/NovaPlayX-NP3X",
-  "seller_fee_basis_points": 0,
-  "attributes": [],
-  "properties": {
-    "files": [
-      {
-        "uri": "https://raw.githubusercontent.com/dafallh85/NovaPlayX-NP3X/main/NP3X_256px.png",
-        "type": "image/png"
-      }
-    ],
-    "category": "image"
-  }
+“name”: “NovaPlayX”,
+“symbol”: “NP3X”,
+“description”: “NovaPlayX is a Solana-based Web3 project exploring blockchain gaming, artificial intelligence, and digital entertainment.”,
+“network”: “Solana”,
+“standard”: “SPL Token”,
+“total_supply”: “1000000000”,
+“mint_address”: “Dsr7cRCNgjjGrSxbka8jiWi446aLuD6TxKDkDMF5vDPE”,
+“website”: “https://novaplayx.sbs/”,
+“email”: “np3x@novaplayx.sbs”,
+“github”: “https://github.com/dafallh85/NovaPlayX-NP3X”,
+“x”: “https://x.com/novaplayxnp3x”,
+“telegram”: “https://t.me/+SYEMsVuve9MwNTM0”,
+“categories”: [
+“Web3 Gaming”,
+“Artificial Intelligence”,
+“Digital Entertainment”
+]
 }
